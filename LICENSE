@@ -9,4 +9,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Text, figures and the paper: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
-Derived data (data/): CC BY 4.0. Petition counts contain public sector information licensed under the Open Government Licence v3.0 (UK Parliament petitions site). Vote and census shares and boundaries via voteReproject (MIT) from House of Commons Library and ONS data (Open Government Licence). Hexagon layout: Open Innovations (MIT).
+My own derived measures are CC BY 4.0. Petition counts contain public sector information licensed under the Open Government Licence v3.0 (UK Parliament petitions site). Vote shares from House of Commons Library (Open Parliament Licence v3.0). Census shares and boundaries from ONS (Open Government Licence). Processing via voteReproject (MIT). Hexagon layout: Open Innovations (MIT).
+
+Contains Parliamentary information licensed under the Open Parliament Licence v3.0. This covers the House of Commons Library election results. The petitions site and ONS data carry the Open Government Licence v3.0, subject to any stated exceptions. Retain third-party credits.
+https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/

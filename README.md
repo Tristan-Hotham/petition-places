@@ -65,7 +65,7 @@ python3 code/09_release.py    # blog, Zenodo files, README, LICENSE, Reddit post
 - voteReproject (Horan, Domijan and Brunsdon 2025, MIT; https://github.com/horankev/voteReproject): 2024 general election results (House of Commons Library), Census 2021 shares and simplified 2024 boundaries (ONS, Open Government Licence).
 - Hexagon layout: Open Innovations, odileeds/hexmaps (MIT).
 - Base map: OpenFreeMap Positron (OpenStreetMap contributors, ODbL). MapLibre GL JS (BSD 3-Clause).
-- Text, figures and derived data CC BY 4.0 (petition data also under the Open Government Licence v3.0); code MIT.
+- My text, figures and original analysis are CC BY 4.0. Code is MIT.
 
 ## Citation
 
@@ -74,3 +74,7 @@ Hotham, T. (2026) What each constituency signs: the geography of UK Parliament p
 Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+## Parliamentary data
+
+Contains Parliamentary information licensed under the Open Parliament Licence v3.0. This covers the House of Commons Library election results. The petitions site and ONS data carry the Open Government Licence v3.0, subject to any stated exceptions. Retain third-party credits. [Open Parliament Licence](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/).

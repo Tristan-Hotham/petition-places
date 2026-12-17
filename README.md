@@ -78,3 +78,5 @@ I wrote the text, with drafting and editing assistance from Claude (Anthropic), 
 ## Parliamentary data
 
 Contains Parliamentary information licensed under the Open Parliament Licence v3.0. This covers the House of Commons Library election results. The petitions site and ONS data carry the Open Government Licence v3.0, subject to any stated exceptions. Retain third-party credits. [Open Parliament Licence](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/).
+
+[File-specific terms and current download](REUSE.md)
